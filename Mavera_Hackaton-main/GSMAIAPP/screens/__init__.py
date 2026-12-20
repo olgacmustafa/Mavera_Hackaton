@@ -1,0 +1,1 @@
+"""EşitAI screens."""

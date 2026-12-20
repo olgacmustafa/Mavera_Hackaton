@@ -1,0 +1,46 @@
+/* OMNI — each route is a live 3D space with usable, readable controls. */
+#roomStage20{position:relative;isolation:isolate;overflow:hidden;min-height:270px;height:clamp(270px,34vh,350px);margin:3px 0 20px;border:1px solid color-mix(in srgb,var(--roomAccent) 55%,#28465e);border-radius:19px;background:radial-gradient(ellipse at 63% 48%,#45637c 0%,#223c56 40%,#0c1d33 84%);box-shadow:0 7px 0 #091b2d,0 18px 35px #081a2c80;direction:ltr}
+#roomStage20[hidden]{display:none}
+#roomStage20 canvas{position:absolute;width:100%!important;height:100%!important;inset:0;cursor:grab;touch-action:none;z-index:1;outline:0}
+#roomStage20 canvas:active{cursor:grabbing}
+#roomStage20::before{position:absolute;content:"";inset:0;background:linear-gradient(90deg,#0e2239cf 0%,#14294080 19%,transparent 45%);z-index:2;pointer-events:none}
+.roomHud20{position:absolute;z-index:3;left:23px;top:20px;max-width:26%;pointer-events:none;text-align:left;text-shadow:0 2px 8px #0c1725}
+.roomSignal20{display:flex;align-items:center;gap:7px;font-size:10px;color:var(--roomAccent);letter-spacing:.13em;font-weight:800}
+.roomSignal20 i{width:7px;height:7px;border-radius:50%;background:var(--roomAccent);box-shadow:0 0 12px var(--roomAccent)}
+.roomHud20 h2{font-size:clamp(19px,2.1vw,30px);line-height:1.1;color:#fff4de;margin:8px 0 7px}
+.roomStatus20{font-size:12px;color:#cfe0e6}
+.roomLinks20{display:flex;flex-wrap:wrap;gap:5px;margin-top:13px;pointer-events:auto}
+.roomLinks20 button,.roomControls20 button,.roomEnable20{background:#162c43e8;border:1px solid #7292ac;color:#dff5fa;border-radius:7px;padding:6px 9px;font:inherit;font-size:11px;cursor:pointer}
+.roomLinks20 button:hover,.roomControls20 button:hover,.roomControls20 button[aria-pressed=true]{background:#375c6e;border-color:var(--roomAccent);color:white}
+.roomControls20{position:absolute;z-index:4;bottom:12px;right:12px;display:flex;align-items:center;gap:5px;white-space:nowrap}
+.roomControls20[hidden]{display:none}
+.roomControls20 span{font-size:10px;color:#d7e9ec;background:#11263ad9;padding:6px;border-radius:6px}
+.roomControls20 button{min-height:30px}
+#roomStage20[data-engine=flat]{height:124px;min-height:124px}
+#roomStage20[data-engine=flat] .roomHud20{max-width:75%}
+.room2D20{position:absolute;right:16px;bottom:14px;z-index:4;font-size:11px;color:#c4e1e5}
+#roomStage20.roomFull20{position:fixed;inset:14px;z-index:10000;margin:0;height:auto;min-height:0;border-radius:14px}
+body.roomModal20{overflow:hidden}
+body:not([data-view=home]):not([data-view=atlasRoute]) #page .card,body:not([data-view=home]):not([data-view=atlasRoute]) #page .gamesHero{box-shadow:0 5px 0 #0a1d2e,0 12px 26px #0b1c2b55;border-top-color:#66899a}
+body:not([data-view=home]):not([data-view=atlasRoute]) #page .answer,body:not([data-view=home]):not([data-view=atlasRoute]) #page .listbtn{box-shadow:0 3px 0 #0c1c2c;transition:transform .16s,box-shadow .16s}
+body:not([data-view=home]):not([data-view=atlasRoute]) #page .answer:hover,body:not([data-view=home]):not([data-view=atlasRoute]) #page .listbtn:hover{transform:translateY(-2px);box-shadow:0 5px 0 #0c1c2c}
+body[data-view=game] #roomStage20{height:clamp(280px,41vh,390px)}
+body[data-view=game] .gameStage .canvasShell{border:1px solid #5b8093;box-shadow:0 5px 0 #0c2334,inset 0 0 25px #12283e}
+body[data-view=games] .gamePreview{perspective:600px}.gamePreview .previewStage{transform:rotateX(8deg) rotateY(-8deg);filter:drop-shadow(3px 10px 5px #081b2b77)}
+@media(min-width:1600px){#roomStage20{height:370px}}
+@media(max-width:720px){#roomStage20{height:270px;min-height:250px}.roomHud20{left:13px;top:12px;max-width:49%}.roomHud20 h2{font-size:18px}.roomLinks20{margin-top:7px}.roomControls20{bottom:8px;right:8px}.roomControls20 span{display:none}}
+@media(prefers-reduced-motion:reduce){#page .answer,#page .listbtn{transition:none!important}}
+/* Keep teacher visibly present inside chat, not above an automatically scrolled page. */
+#roomStage20.roomDock20{height:290px;min-height:290px;margin:0 0 4px}
+#roomStage20.roomDock20 .roomHud20{top:12px;left:14px;max-width:52%}
+#roomStage20.roomDock20 .roomHud20 h2{font-size:17px}
+#roomStage20.roomDock20 .roomHud20 .roomLinks20{margin-top:6px}
+#roomStage20.roomDock20 .roomControls20 span{display:none}
+#roomStage20.roomDock20.roomFull20{height:auto}
+body[data-view=game] #roomStage20{height:clamp(320px,43vh,430px);margin-top:12px}
+#roomStage20 .roomGame20{position:absolute;z-index:5;bottom:13px;left:20px;display:flex;gap:6px}
+#roomStage20 .roomGame20[hidden]{display:none}
+.roomGame20 button{border:1px solid #8ac9ca;background:#173349e8;border-radius:9px;font-size:20px;color:#e8faf5;min-width:38px;min-height:38px;cursor:pointer}
+.roomGame20 button:hover{background:#426d78}
+#roomStage20[data-engine=flat] .roomGame20{display:none}
+@media(max-width:720px){#roomStage20.roomDock20{height:290px}#roomStage20 .roomGame20{bottom:48px;left:8px}}

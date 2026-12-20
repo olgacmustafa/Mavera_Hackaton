@@ -1,0 +1,20 @@
+﻿Adım V4 • Türkçe ses modeli ve çalıştırma bileşenleri
+
+Piper tr_TR-dfki-medium • tr.onnx, tr.onnx.json
+Kaynak https://huggingface.co/rhasspy/piper-voices/tree/main/tr/tr_TR/dfki/medium
+Model kartı SesModeli.txt içindedir. Kaynak dosyalar kısa yerel adlarla paketlendi.
+Veri kümesi DFKI / MaryTTS • https://github.com/marytts/dfki-ot-data/
+Veri kümesinin lisansı CC BY-NC-SA 4.0 • https://creativecommons.org/licenses/by-nc-sa/4.0/
+Bu paket ticari olmayan bir eğitim prototipi için hazırlandı. Ticari kullanım ve yeniden dağıtımdan önce ses modelinin ve bileşenlerin koşullarını kontrol edin.
+
+@diffusionstudio/piper-wasm 1.0.0 • Konstantin Paulus • MIT
+https://github.com/diffusion-studio/piper-wasm
+Derleme adımları ve kaynaklar Piper-WASM.md dosyasındadır.
+https://github.com/wide-video/piper-phonemize
+https://github.com/rhasspy/espeak-ng • eSpeak NG bileşeni için GPL-3.txt
+ONNX Runtime Web 1.20.1 • https://github.com/microsoft/onnxruntime/tree/v1.20.1
+ONNX.txt ve ONNX-ThirdPartyNotices.txt dosyalarına bakın.
+WebM Muxer 5.1.4 • Vanilagy • https://github.com/Vanilagy/webm-muxer
+WebM-Muxer.txt dosyasına bakın.
+
+Qwen 2.5 3B ağırlıkları ve Ollama ayrı bir yerel kurulumdan kullanılır.

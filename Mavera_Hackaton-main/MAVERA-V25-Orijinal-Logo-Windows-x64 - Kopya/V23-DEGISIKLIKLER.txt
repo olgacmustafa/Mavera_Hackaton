@@ -1,0 +1,18 @@
+MAVERA V23 — Müfredat ve konu anlatımları arayüz aktarımı
+
+V22 Kolay Bağlantı sürümü temel alındı.
+Arkadaşın paylaştığı V22 EşitAI dosyasından sadece Müfredat dizini ve
+Konu anlatımları kitap kartları, arama, favoriler, ders seçimi,
+konu listesi ve isteğe bağlı 3D oda ön yüzü aktarıldı.
+Müfredat/kendi hazır konuları ekranından sınıf seçince aynı ekran
+açık kalır. Konuların mevcut içerik verileri değişmedi.
+Ollama metni kullanılmadı; V22'nin Gemini/GSM mimarisi korunur.
+Testler için arkadaşın yeni tasarımı aktarılmadı.
+Diğer sayfalara ait stil kuralları ve backend kaynakları değişmedi.
+Mevcut öğrenci ilerleme dosyası korunur.
+
+Doğrulama: Go testleri başarılı; tarayıcıda iki ekranın kitap
+kartları, arama, favori, konu okuyucu, müfredat detayına geçiş, 3D
+oda aç/kapat, sınıf değişikliği ve diğer mevcut ekranların açılması
+kontrol edildi. Windows x64 derlemesi hazır. Canlı SIM/Google API
+ve gerçek Windows çalışma ortamı tekrar test edilmedi.

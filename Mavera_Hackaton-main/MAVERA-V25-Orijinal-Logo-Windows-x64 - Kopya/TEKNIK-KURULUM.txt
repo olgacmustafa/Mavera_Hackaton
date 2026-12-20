@@ -1,0 +1,113 @@
+MAVERA V22 NEXUS — Gemini + GSM — Windows x64
+==============================================
+
+KURULUM
+ZIP dosyasının tamamını yeni bir klasöre çıkar. Mavera.exe'yi çalıştır.
+V22'de normal kurulum için Telefonla bağlan ve İnternetle bağlan vardır.
+Gelişmiş protokoller Bağlantı bilgilerini düzenle bölümündedir.
+Ollama, Python veya yerel dil modeli kurulumuna ihtiyaç yoktur.
+Windows'ta güncel Edge/WebView2 gerekir; normal pencere açılmazsa
+TARAYICIDA.bat aynı sunucuyu tarayıcıda açar. V20'nin yerel profil,
+12 sınıf müfredat dizini, hazır dersler, testler, oyunlar, 3D odalar
+ve Piper ses üretimi korunmuştur. Müfredat dizini tüm kazanım metinleri
+ve tüm MEB kitapları anlamına gelmez.
+
+1. EN HIZLI FULL DEMO: GEMINI (internetli cihaz)
+Ayarlar > Gemini ve GSM yapay zekâ > Gemini API — internet.
+Google AI Studio'dan aldığın Gemini API anahtarını yaz.
+Model: auto. Bağlantıyı kaydet ve kontrol et.
+Yapay Öğretmen'e girip soru sor. Hazır soru çözümünde video oluştur seç.
+Gemini öğretmen yanıtını, kişisel hata analizini, yeni dersleri ve
+çözüm animasyonunun sahne/ses senaryosunu üretebilir. Geometri ve
+hesaplamalar mevcut doğrulanmış içerikten; video görüntü ve ses
+cihazda üretilir, hazır video indirilmez. Üretilen video WebM'dir.
+Anahtar yalnızca çalışan sunucunun belleğinde kalır; her yeni
+açılışta girilebilir veya GEMINI_API_KEY ortam değişkeni kullanılabilir.
+Gemini ücret/kota koşulları hesabına bağlıdır.
+
+2. ARKADAŞLARININ MEVCUT GSM CHAT SİSTEMİ
+Onların GSMAIAPP ZIP'ini kendi cihazında ayrı yere çıkar.
+Ayarlar > Telefonla bağlan.
+.env içe aktar düğmesine basıp GSMAIAPP klasöründeki .env'yi seç.
+Alternatif olarak öğrencinin Android SMSGate yerel HTTP adresi,
+kullanıcı adı, şifre ve arkadaşlarının aktif merkez telefon numarasını
+elle gir. Bu veriler gizlidir; bu ZIP'e kopyalanmamıştır.
+Öğrenci bilgisayarı ile öğrencinin SMSGate telefonu aynı yerel ağda
+olmalı (örneğin telefon hotspotu). Öğrencide mobil veri/internet
+gerekmez; SIM'de SMS gönderme/alma ve GSM kapsaması gerekir.
+Merkezde arkadaşlarının SMS->Gemini->SMS servisi çalışmalıdır.
+SMS iletim/ücret onayını ver, Bağlantıyı kontrol et.
+Yapay öğretmene soru sor; gelen SMS cevabı sohbet ekranında görünür.
+Bu eski protokol düz metindir. Uzun ders/kişiselleştirme/JSON sahne
+planı garanti edilmediği için o özelliklerde yerel içerik ve kurallar
+kullanılır; bu sonuçlar Gemini sonucu gibi etiketlenmez. Aynı anda
+bir istek gönderilir; eski gecikmiş cevapların karışma riski vardır.
+Gateway kontrolü merkezin gerçekten yanıt verdiğini göstermez.
+
+3. TÜM YAPAY ZEKA ÖZELLİKLERİ İÇİN GELİŞMİŞ GSM (V22 merkez)
+İki telefon/SIM ve iki rol gerekir: internetli merkez ve internetsiz
+öğrenci. Telefonlar GSM kapsamasında, her telefon kendi bilgisayarıyla
+yerel ağ bağlantısında olmalıdır. Merkez bilgisayara internet gerekir.
+Merkez çalışır durumdayken öğrenci internetsiz kalabilir.
+
+MERKEZ:
+a) V22'i aç; Ayarlar > Gemini API — internet; anahtar ve auto,
+   Bağlantıyı kontrol et.
+b) Merkez Android'de SMSGate yerel servisini başlat.
+c) V22 > MAVERA SMS: yerel Gateway adresi, kullanıcı adı, şifre.
+   Test modu — tek numara, öğrencinin SIM telefon numarasını gir.
+d) SMS limiti varsayılan 15. Gelişmiş veri paketlerini test ediyorsan
+   rıza ve SMS maliyetini hesaba katarak 30 veya 60 seçebilirsin.
+   Jüri modunda sınır 15; gelişmiş protokol yalnızca test modunda.
+   Geçici hafızayı seçebilirsin. Onay ver ve servisi başlat.
+
+ÖĞRENCİ:
+a) Kendi Android SMSGate yerel servisini başlat, bilgisayarı aynı
+   yerel ağa bağla. İnternet bağlantısı gerekmese de GSM SMS gerekir.
+b) V22 > Ayarlar > MAVERA merkez — gelişmiş GSM.
+c) Kendi telefonunun yerel Gateway adresi, kullanıcı adı, şifre;
+   merkez telefonunun SIM numarası. SMS maliyeti/veri iletimini
+   onayla ve kontrol et. Yapay öğretmeni/video/analizi dene.
+d) V22'in sıkıştırılmış paketleri özgün istek kimliği, parça numarası
+   ve karşı tarafın telefonuyla eşleşir. Yanıt tamamlanınca işlenir.
+   Tek yanıt birden fazla SMS gerektirebilir. Büyük istekler sınırı
+   aşarsa hata döner; aynı isteği otomatik yeniden göndermez.
+   Bu mod internet bağlantısı olmadan Gemini'nin buluttaki kendisine
+   doğrudan bağlanmaz: internetli merkez aracılık eder.
+
+4. ARKADAŞLARININ HTTPS API'Sİ (opsiyonel)
+Ayarlar > Arkadaşların merkez API — internet; kendi API adresi,
+API anahtarı ve öğrenci numarası. Gerçek /chat uç noktası gereklidir.
+Paylaşılan GSMAIAPP README'si /chat'in eksik olduğunu belirtiyor;
+merkez güncellendiyse denenebilir. /health tek başına sohbet testi değil.
+
+5. NORMAL TÜŞLU TELEFON SMS
+Merkezde Gemini ve MAVERA SMS servisi çalışırken öğrenci
+"MAVERA Fotosentez nedir?" şeklinde mesaj gönderir.
+Jüri modunda yalnızca MAVERA komutuyla başlayan geçerli Türkiye mobil
+numaralarına, seçilmiş üst sınıra kadar yanıt verir. SMSGate kuyruğa
+kabul etti diye SMS'nin teslim edildiği kesin değildir.
+
+6. İNTERNET VE GSM İKİSİ DE YOKSA
+Hazır yazılı dersler, testler, oyunlar, yerel soru çözüm animasyonu ve
+Piper seslendirme çalışır. Gemini sohbeti/yeni AI içeriği üretimi için
+internet veya çalışan GSM merkezi gerekir. Otomatik SMS'ye geçiş
+yapılmaz; maliyetin kontrolü için modu bilinçli seçmelisin.
+
+GİZLİLİK VE TEST
+- SMS ve Gemini'ye ilgili soru, sohbet bağlamı veya hata analizi metni
+  gönderilebilir; kişisel bilgi yazma. SIM/Gateway/Google hizmetleri
+  kendi koşullarına tabidir. SMS uçtan uca şifreli değildir.
+- Yerel Gateway adresi kullan (public adres değil). SMSGate şifresini
+  ve API anahtarlarını paylaşma. Daha önce paylaştığın anahtarları değiştir.
+- Bu sürümde Ollama çağrısı yok; Piper bir yerel SES modelidir ve
+  dil modeli değildir. Yerel hesaplama ve içerik kontrolleri korunur.
+- Simüle Gemini REST, mock iki SMSGate ile merkez-öğrenci akışı,
+  paket bölme/birleştirme ve gerçek tarayıcı video üretimi test edildi.
+- Fiziksel SIM, arkadaşlarının canlı merkezinin güncel kodu, gerçek
+  Google API anahtarının kotası ve Windows pencere açılışı bu ortamda
+  doğrulanamadı; jüri öncesi mutlaka iki gerçek telefonla dene.
+- Eski protokol normal SMS sohbetini hedefler. Tüm yapılandırılmış
+  özellikler için doğrudan Gemini veya V22 gelişmiş merkez gereklidir.
+- Yapay zekâ yanıtları yanlış olabilir; gerçek öğrenme değerlendirmesi
+  için öğretmen kontrolü gerekir.

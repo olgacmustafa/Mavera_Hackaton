@@ -1,0 +1,13 @@
+V22:
+- Go testleri: V21 Gemini ve GSM entegrasyonları; ZIP/.env okuma,
+  sadece izinli alanların alınması, içe aktarımın kendiliğinden bağlantı
+  kurmaması, birden fazla ayar dosyası bulunan ZIP'i reddetme.
+- Tarayıcı: kullanıcı tarafından verilen gerçek GSMAIAPP ZIP dosyasından
+  ayarları otomatik okuma; SMS onayı verilmeden gönderimi durdurma;
+  mock yerel SMSGate'e bağlanma, Yapay Öğretmen ekranında soru gönderme
+  ve mock gelen SMS cevabını gösterme; internet seçeneğinin doğru
+  alanları göstermesi. Gerçek kişilere SMS gönderilmedi.
+- Windows x64 programı derlendi; 12 sınıf hazır içerik yapısal testleri.
+- V21'in yerel video/Piper render testi ve 3D özellikleri korunmuştur.
+- Fiziksel SIM, gerçek arkadaş merkezi, Gemini hesabı ve Windows çalışma
+  ortamı burada canlı test edilmedi.

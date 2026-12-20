@@ -1,0 +1,11 @@
+MAVERA V25 — Orijinal amblem
+
+V24 temel alındı. Kullanıcının verdiği Kayıt 2026-12-20 035409(3).mp4
+dosyasında 2.10 saniyede görünen özgün MAVERA amblemi doğrudan
+videodan PNG olarak alındı. Yalnız çevresindeki video arka planı,
+çizgileri ve kenarlar kırpıldı/saydamlaştırıldı; amblem yeniden
+çizilmedi. Amblem açılışta, menüde ve tarayıcı sekmesinde aynı
+yerel görüntü dosyasıyla gösterilir. Açılıştaki slogan ve diğer V24
+okunabilirlik düzenlemeleri korunur. Windows EXE dosyasının işletim
+sistemi simgesi (eski kaynak) değişmedi.
+Backend, eğitim içeriği, oyunlar ve AI/GSM bağlantı kodları değişmedi.

@@ -1,0 +1,12 @@
+.gradePicker17{display:flex;align-items:center;gap:7px;color:#c5cce2;font-size:12px;white-space:nowrap}
+.gradePicker17 select{border:1px solid #3a405c;background:#151c32;color:#e0d9ff;padding:9px 12px;border-radius:12px;min-width:100px;font-size:12px}
+.gradeIntro17{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:20px;flex-wrap:wrap}
+.gradeIntro17 h3{margin:6px 0}
+.gradeIntro17 .minor{max-width:750px}
+.curriculumSubject17 .currUnits17{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:8px;margin-top:15px}
+.currUnits17 .listbtn{display:flex;align-items:center;gap:10px;white-space:normal;text-align:start;min-height:54px;height:auto;padding:12px}
+.currUnits17 .listbtn>span:first-child{flex:1}.currUnits17 .listbtn .minor{font-size:11px;max-width:94px;line-height:1.25}.currUnits17 svg{flex-shrink:0}
+.currLinks17{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.currURL17{overflow-wrap:anywhere;font-size:12px;display:block;margin-top:12px}
+.currNote17{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;margin-top:24px}
+@media(max-width:750px){.gradePicker17 span{display:none}.gradePicker17 select{min-width:84px;padding:8px}.gradeIntro17{gap:10px}}

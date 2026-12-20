@@ -1,0 +1,1 @@
+{"private":true,"name":"mavera-odyssey19-3d","version":"19.0.0","type":"module","scripts":{"build":"node build.mjs"},"dependencies":{"three":"0.170.0"},"devDependencies":{"esbuild":"0.24.2"}}

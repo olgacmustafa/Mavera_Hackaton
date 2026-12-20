@@ -1,0 +1,19 @@
+MAVERA V24 — Kurumsal açılış ve okunabilirlik
+
+V23 temel alındı. Uygulama açıldığında yerel vektörlerden çizilen M/açık
+kitap amblemi, ışık çizgileri, MAVERA yazısı ve "Eğitim herkesin hakkı."
+sloganı gösterilir. Açılış normalde yaklaşık 3–4 saniye sürer; Atla
+düğmesi veya Esc ile kapanır. Aynı pencere oturumunda tekrar gösterilmez.
+Azaltılmış hareket tercihi varsa kısa, hareketsiz açılış kullanılır.
+İnternet, harici font veya video dosyası gerekmez.
+
+Menü, ders okuyucu, test yanıtları, sohbet, arama kutuları ve harita
+etiketleri daha okunur yazı büyüklüğü, aralık ve renklerle güncellendi.
+Müfredat, 3D sahneler, ders içerikleri, oyunlar, öğrenme takibi,
+yapay öğretmen, GSM/SMS ve Gemini bağlantı kaynakları değişmedi.
+
+Açmak için Mavera.exe; mevcut bağlantı kurulumunuz ve öğrenci verileri
+önceki sürümdeki gibi kullanılır. Bkz. BENI-OKU.txt ve TEKNIK-KURULUM.txt.
+
+Go testleri ve içerik yapısal doğrulaması başarılı. Windows x64
+derlemesi hazır. Canlı Windows, SIM ve Google API bu sürümde denenmedi.

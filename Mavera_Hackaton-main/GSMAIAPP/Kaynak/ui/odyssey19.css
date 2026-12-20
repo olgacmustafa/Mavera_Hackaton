@@ -1,0 +1,74 @@
+/* ODYSSEY — cinematic real-time 3D world HUD. Atlas remains the accessible fallback. */
+:root{--side:204px;--ink:#f5f5ed;--muted:#a9becd;--pine:#9fe4cf;--edge:#344d62;--line:#344d62;--field:#132c40;--glass:linear-gradient(150deg,#1b3446,#142a3a);--text2:#d5e1e5}
+html,body{background:#0e1f30;color:var(--ink)}
+.cosmos16{background:radial-gradient(ellipse at 68% 8%,#29485f 0,transparent 57%),radial-gradient(ellipse at 3% 92%,#202e48,transparent 55%),#0e1f30}
+#bar{background:linear-gradient(170deg,#172b3b,#101e31);border-color:#344a5e}
+.logo{color:#fff0d6}.logo img{background:#395d66;border-color:#8caeaa}
+.logo small{color:#9db6c0;letter-spacing:.08em}
+#bar .nav.on{background:linear-gradient(115deg,#345e68,#273f52);border-color:#69998f;color:#e6f6e5}
+#bar .nav:hover:not(:disabled){background:#2b4558;border-color:#56768a}
+header{background:linear-gradient(#142637f5 65%,#14263700);border-color:#344d62}
+header h1{color:#fff2d9}.langPick8 select,.gradePicker17 select,.menuToggle11{background:#193247;border-color:#49657c}
+main{padding-inline:clamp(13px,2vw,29px)}
+.card,.atlasQuest18,.atlasStatsPanel18,.atlasShortcut18,.atlasXP18,.atlasAchievementCard18{background:linear-gradient(140deg,#223e50,#14283b);border-color:#42647b}
+.atlasQuest18{background:radial-gradient(ellipse at 50% 0%,#76674b66,transparent 75%),linear-gradient(145deg,#21394a,#182b40)}
+.atlasStatsPanel18{background:linear-gradient(140deg,#203a4a,#182b40)}
+.atlasTop18{margin-bottom:14px}.atlasIntro18 h2{font-size:clamp(27px,3vw,43px);color:#fff1d2;text-shadow:0 3px 16px #102338}
+.atlasEyebrow18{color:#98d7c9}.atlasIntro18 p{color:#b9cddb}
+.atlasLayout18{grid-template-columns:minmax(0,1fr) minmax(232px,258px);gap:14px}
+.atlasMapPanel18{border-color:#5c7c8e;background:#112638;box-shadow:0 8px 0 #0b1b2a,0 14px 35px #0a172791;border-radius:18px}
+.atlasMapHeader18{background:linear-gradient(120deg,#29465b,#1d3247);border-color:#50738b;padding:13px 15px}
+.atlasMapHeader18 h3{font-size:18px;color:#fff0d2}.atlasMapHeader18 small{color:#bbcddd}
+.atlasMapLink18{background:#203b4e;border-color:#638899;color:#d6f0e3}
+.atlasLegend18{background:#1a3245;border-color:#4d6b80;color:#d0dfdf}
+.atlasXP18{background:linear-gradient(125deg,#324f56,#233648);border-color:#6c8a82}
+.atlasQuest18,.atlasStatsPanel18{padding:16px}
+.atlasQuestIllustr18{height:77px}
+.atlasBottom18{margin-top:17px}
+.odyssey3D19{height:clamp(510px,64vh,700px)!important;min-height:450px;position:relative;isolation:isolate;overflow:hidden;direction:ltr;
+ background:radial-gradient(ellipse at 50% 4%,#53667d88 0%,transparent 52%),radial-gradient(ellipse at 15% 77%,#4985a14f 0%,transparent 60%),linear-gradient(156deg,#182c4a 2%,#28475f 53%,#101f3c 100%)}
+.odyssey3D19:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#11243b1a,transparent 30%,#14274422);z-index:-1;pointer-events:none}
+.odyssey3D19 .atlasTerrain18{position:absolute;inset:0;width:100%!important;height:100%!important;display:block;z-index:1;pointer-events:auto;cursor:grab;touch-action:none}
+.odyssey3D19 .atlasTerrain18:active{cursor:grabbing}
+.odyssey3D19 .atlasNode18{transform:translate(-50%,-2px);flex-direction:row;align-items:center;justify-content:center;gap:0;min-height:0;width:max-content;max-width:min(184px,27%);padding:0;filter:drop-shadow(0 3px 5px #091628b8);z-index:5;outline-offset:5px;pointer-events:auto}
+.odyssey3D19 .atlasMedal18{display:none}
+.odyssey3D19 .atlasNodeLabel18{position:relative;padding:7px 11px;border-radius:10px;min-height:0;max-width:100%;background:linear-gradient(155deg,#243e50ec,#102639f5);border:1px solid #83b4b5;box-shadow:inset 0 1px 0 #d1f4ed17,0 2px 0 #0c2230;gap:2px;transition:transform .15s,box-shadow .15s;color:#f7f7ec}
+.odyssey3D19 .atlasNodeLabel18:before{position:absolute;content:"";left:50%;top:-7px;transform:translateX(-50%) rotate(45deg);height:11px;width:11px;background:#263f50;border-left:1px solid #83b4b5;border-top:1px solid #83b4b5;border-radius:2px}
+.odyssey3D19 .atlasNodeLabel18 b{font-size:12px;position:relative;line-height:1.24}
+.odyssey3D19 .atlasNodeLabel18 small{font-size:9.5px;position:relative;color:#b3d3d7}
+.odyssey3D19 .atlasNode18.review .atlasNodeLabel18{border-color:#ebc479;background:linear-gradient(145deg,#52443bea,#263244)}
+.odyssey3D19 .atlasNode18.review .atlasNodeLabel18:before{border-color:#eac577;background:#52443b}
+.odyssey3D19 .atlasNode18.review .atlasNodeLabel18 small{color:#ffe0a0}
+.odyssey3D19 .atlasNode18.mastered .atlasNodeLabel18{border-color:#9ce6b8}
+.odyssey3D19 .atlasNode18.chosen .atlasNodeLabel18{border:2px solid #ffde8d;box-shadow:0 0 18px #ffcf7960,0 3px 0 #0b1e2b}
+.odyssey3D19 .atlasNode18:hover:not(:disabled) .atlasNodeLabel18{transform:translateY(-4px);border-color:#fff0c9;background:#294f61;color:#fff}
+.odysseyControls19{position:absolute;top:12px;left:12px;display:flex;gap:5px;z-index:500;align-items:center;padding:5px;background:#14283de0;border:1px solid #62849891;border-radius:13px;box-shadow:0 4px 18px #06121e60;backdrop-filter:blur(8px)}
+.odysseyControls19 button{border:1px solid #496478ab;min-width:31px;height:32px;border-radius:8px;font-size:19px;line-height:1;color:#d9e9e9;background:#2542569e;padding:0 8px;gap:4px;white-space:nowrap;font-weight:800}
+.odysseyControls19 button[data-3d=flat]{font-size:12px}
+.odysseyControls19 button span{font-size:10px}
+.odysseyControls19 button:hover:not(:disabled),.odysseyControls19 button[aria-pressed=true]{color:#fff2ce;background:#4a6d70;border-color:#a5cdb9}
+.odysseySelect19{position:absolute;top:14px;right:14px;z-index:500;max-width:35%;height:38px;border-radius:10px;background:#162d42ed!important;color:#e2f0e7!important;border:1px solid #7a9da6!important;font-size:12px;padding:5px 9px;box-shadow:0 3px 9px #102031}
+.odysseyHint19{position:absolute;bottom:13px;left:50%;transform:translateX(-50%);z-index:500;max-width:96%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#cbdde3;background:#0c2236d9;border:1px solid #7e9ca64f;border-radius:20px;padding:6px 12px;font-size:10px;letter-spacing:.02em;pointer-events:none}
+.odyssey3D19:fullscreen,.odysseyMax19{height:100vh!important;width:100vw!important;border:0!important;border-radius:0!important}
+.odysseyMax19{position:fixed!important;inset:0!important;z-index:1000!important}
+.odysseyFlatSwitch19{position:absolute;z-index:20;right:8px;top:8px;padding:7px 10px;border:1px solid #83b7a8;background:#183e4a;color:#d9eedd;border-radius:9px;font-size:11px}
+body[data-view=atlasRoute] .atlasSide18{top:100px!important}
+.atlasRouteTop18{margin-bottom:13px}
+.atlasTrophy18{background:#183043;border-color:#37586a}
+.atlasWin18.win{background:radial-gradient(ellipse at 8% 10%,#7f754e,transparent 48%),linear-gradient(125deg,#2e4b55,#1b314a);border-color:#a69565}
+.atlasWin18.win>span{animation:odysseyReward19 .6s cubic-bezier(.2,.85,.24,1.15) both}
+@keyframes odysseyReward19{0%{transform:scale(.62) rotate(-15deg);opacity:.15}100%{transform:scale(1) rotate(0);opacity:1}}
+@media(max-width:1080px){.atlasLayout18{grid-template-columns:1fr}.odyssey3D19{height:clamp(480px,65vh,650px)!important}}
+@media(max-width:650px){.odyssey3D19{height:520px!important;min-height:380px}.odysseyControls19{top:7px;left:7px;gap:3px}.odysseyControls19 button{min-width:24px;padding:0 5px;font-size:16px;height:29px}.odysseyControls19 button span{display:none}.odysseySelect19{top:8px;right:7px;font-size:10px;height:33px;max-width:32%}.odyssey3D19 .atlasNode18{max-width:32%}.odyssey3D19 .atlasNodeLabel18{padding:4px 6px}.odyssey3D19 .atlasNodeLabel18 b{font-size:9px}.odyssey3D19 .atlasNodeLabel18 small{font-size:8px}.odysseyHint19{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.atlasWin18.win>span{animation:none}}
+/* Rich deep-sky backdrop with a local nebula illustration; WebGL geometry stays interactive above it. */
+.odyssey3D19{
+ background-image:linear-gradient(155deg,#0b1e32b8 0%,#1b354a80 48%,#102038c9 100%),radial-gradient(ellipse at 12% 15%,#5f859451,transparent 55%),url('nebula16.png');
+ background-size:cover,cover,cover;background-position:center,center,center 50%;
+}
+.atlasRouteMap18.odyssey3D19{height:clamp(585px,72vh,780px)!important}
+.odyssey3D19 .atlasNode18{max-width:min(157px,25%)}
+.odyssey3D19 .atlasNodeLabel18{padding:6px 9px}
+.odyssey3D19 .atlasNodeLabel18 b{font-size:11.5px}
+.odyssey3D19 .atlasNodeLabel18 small{font-size:9px}
+@media(max-width:650px){.atlasRouteMap18.odyssey3D19{height:620px!important}.odyssey3D19 .atlasNode18{max-width:32%}.odyssey3D19 .atlasNodeLabel18 b{font-size:9px}.odyssey3D19 .atlasNodeLabel18 small{font-size:8px}}

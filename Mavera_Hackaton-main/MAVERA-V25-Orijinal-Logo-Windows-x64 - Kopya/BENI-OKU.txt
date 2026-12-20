@@ -1,0 +1,55 @@
+MAVERA V22 — 3 ADIMDA BAĞLAN
+============================
+
+1. ZIP'i tamamen çıkar, Mavera.exe'yi çalıştır.
+   Ollama kurmana, PowerShell komutu yazmana gerek yok.
+
+2. Ayarlar > TELEFONLA BAĞLAN seç.
+   "Arkadaşının GSMAIAPP ZIP dosyasını seç" alanından sana verilen
+   GSMAIAPP ZIP'ini doğrudan seç. Uygulama sadece bağlantı ayarlarını okur.
+   SMS iznini işaretle ve BAĞLAN'a bas.
+
+   Ön koşul: SMS Gateway olan telefon açık ve SMS alıp gönderebiliyor
+   olmalı; bilgisayarla aynı yerel ağda olmalı. Arkadaşlarının Gemini'ye
+   bağlı çalışan SMS sistemi de çalışıyor olmalı.
+   Eğer ZIP'teki bilgiler arkadaşının telefonuna aitse ve sen kendi
+   telefonunu kullanacaksan, "Bağlantı bilgilerini düzenle" içinden
+   SMS Gateway ekranında gördüğün Local address, kullanıcı adı ve şifreyi
+   düzelt. Karşı tarafın SMS alan telefon numarasını değiştirme (doğru
+   numarayı arkadaşından öğren).
+
+3. "Yapay öğretmene git" düğmesine bas. İlk sorunu sor.
+   Gelen gerçek SMS yanıtı sohbet ekranında görünecek.
+   "Telefon bağlantısı başarılı" yalnızca Gateway'e erişimi doğrular;
+   gerçekten SMS yanıtı gelmeden Gemini'nin çalıştığı kesinleşmez.
+
+İNTERNETLİ KULLANIM (alternatif)
+Ayarlar > İNTERNETLE BAĞLAN. Gemini API anahtarını yapıştır, BAĞLAN.
+Yeni kişisel anlatımlar, AI video senaryosu ve sohbet bu modda Gemini'den gelir.
+Modeli uygulama otomatik seçer. Google AI Studio API anahtarı gerekir.
+Anahtar yoksa arkadaşından kendi paylaşıma yetkili anahtarını veya API
+erişimini iste; anahtarları herkese açık paylaşma.
+
+TELEFON MODUNDA
+Arkadaşının mevcut düz SMS sistemi sohbet üretir. Hazır ders, test,
+oyun, animasyonlu video ve Piper ses cihazda çalışır. Yeni yapılandırılmış
+Gemini ders/video planı için internetli kullanım veya özel gelişmiş
+GSM kurulumu gereklidir. Özel kurulum normal kullanıcıya yönelik değildir.
+
+GİZLİLİK
+ZIP bu bilgisayardaki MAVERA uygulamasınca okunur, dışarı yüklenmez.
+İçe aktarmakla SMS gönderilmez; izin ve soru gönderme gerekir.
+SMS ücrete tabi olabilir. Anahtar ve şifreler yalnız bu oturumda bellekte
+kalır. Uygulamayı tekrar açtığında dosyayı yeniden seç veya anahtarı gir.
+
+HATA VARSA
+- Yerel adresi kontrol et: telefonda SMS Gateway uygulamasındaki
+  Local address kullanılmalı, Public address değil.
+- Bağlan başarılı ama yanıt yoksa arkadaşının SMS-Gemini sistemi açık mı,
+  numarası doğru mu ve SIM SMS gönderebiliyor mu, bunları kontrol et.
+- Arkadaşının gerçek merkez sistemi ve fiziksel SIM burada canlı olarak
+  test edilmemiştir. ZIP içe aktarımı gerçek dosyayla, sohbet taşıması
+  simüle edilmiş SMS Gateway ile sınanmıştır.
+
+Eski gelişmiş seçenekler "Bağlantı bilgilerini düzenle" altında durur.
+Merkez/jüri servisi ayarları için TEKNIK-KURULUM.txt (isteğe bağlı).
